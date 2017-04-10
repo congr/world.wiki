@@ -11,5 +11,6 @@
 # maximum independent set  
    min vertex cover와 반대
 # MCMF (with spfa)  
-   network flow (max flow) 는 dfs or bfs를 돌려서 최대 유량을 알아냄. 
+   network flow (max flow) 는 dfs or bfs를 돌려서 최대 유량을 알아냄.   
+
    mcmf는 최소비용 (최대) 유량 이므로 비용이 추가되므로 Dijkstra, Bellman Ford(음수고려), SPFA(음수고려한 O(E)로 돌아가는 shortest path faster algorithm 대박! 94년도에 Fanding daun 이 만듦- 중국인?) 고민되면 그냥 MCMF는 SPFA와 함께...
