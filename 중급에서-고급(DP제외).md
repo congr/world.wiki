@@ -11,7 +11,7 @@
 <li><a href="https://www.acmicpc.net/problem/1671">상어의 저녁식사</a></li>
 <li><a href="https://www.acmicpc.net/problem/1348">주차장</a></li>
 <li><a href="https://www.acmicpc.net/problem/1420">학교 가지마!</a> <span>min-vertex-cut, 간선을 자르는 것이 아니고 정점을 막는 경우 혹은 단한번만 정점을 지나야 한다는 조건이 있다면 Vin - Vout으로 나눔</span></li>
-<li><a href="https://www.acmicpc.net/problem/1867">돌멩이 제거 <span>이분매칭 행열 발상의 전환이 필요하고, 이분매칭임을 눈치채면 코딩은 초간단 </span></a></li>
+<li><a href="https://www.acmicpc.net/problem/1867">돌멩이 제거</a> <span>이분매칭 행열 발상의 전환이 필요하고, 이분매칭임을 눈치채면 코딩은 초간단 </span></li>
 <li><a href="https://www.acmicpc.net/problem/2414">게시판 구멍 막기</a><span>N-Rook과 같이 행열 그래프 별도로 각각 만들고, 이분매칭 - N-Rook보다는 더 이해 쉬운듯 </span></li>
 <li><a href="https://www.acmicpc.net/problem/11014">컨닝 2</a></li>
 </ul>
