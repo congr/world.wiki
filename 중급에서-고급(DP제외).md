@@ -56,11 +56,11 @@
 </ul>
 <h4 id="5-">5. 네트워크 플로우 문제 풀이</h4>
 <ul>
-<li><a href="https://www.acmicpc.net/problem/1733">등번호</a></li>
-<li><a href="https://www.acmicpc.net/problem/1760">N-Rook</a></li>
+<li><a href="https://www.acmicpc.net/problem/1733">등번호</a><span>이분 매칭 제일 단순한 형태</span></li>
+<li><a href="https://www.acmicpc.net/problem/1760">N-Rook</a><span>비슷한 문제 다시 풀 수 있을 지...</span></li>
 <li><a href="https://www.acmicpc.net/problem/2570">비숍2</a></li>
 <li><a href="https://www.acmicpc.net/problem/2787">흔한 수열 문제</a></li>
-<li><a href="https://www.acmicpc.net/problem/5651">Crucial Links</a></li>
+<li><a href="https://www.acmicpc.net/problem/5651">Crucial Links</a><span>최대 유량을 결정짓는 edge를 crucial link라고 함.</span></li>
 <li><a href="https://www.acmicpc.net/problem/1658">돼지 잡기</a></li>
 <li><a href="https://www.acmicpc.net/problem/10319">좀비 아포칼립스</a></li>
 <li><a href="https://www.acmicpc.net/problem/1031">스타 대결</a></li>
