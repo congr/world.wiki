@@ -1,14 +1,14 @@
-1. Arrays and Strings
+# 1. Arrays and Strings
 
-Hash Tables
+## Hash Tables
 
-ArrayList & Resizable Arrays
+## ArrayList & Resizable Arrays
 
-StringBuilder
+## StringBuilder
 
-Q1.1 Is Unique
+### Q1.1 Is Unique
 
 https://github.com/congr/world/issues/130
 
 
-Q1.2 Check Permutation
+### Q1.2 Check Permutation
