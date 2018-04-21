@@ -1,15 +1,8 @@
-// bin폴더에서 실행
+* [DS & Algorithms](https://github.com/congr/world/wiki/%5BNote%5D-DS-&-Algorithms)
+    * [Network Flow](https://github.com/congr/world/wiki/Network-Flow)
+    * [MCMF](https://github.com/congr/world/wiki/MCMF)
 
-$java Main01 ../../../sample.in
-
-
-$ java Main ../problem_1_Set1.in
-
-// 혹은 프로젝트 홈에서 (bin/Main : 경로를 인식 못함)
-
-$ java -cp bin Main proble_1_Set1.in
-
-
-$ g++ p1.cpp -o p1
-
-$ ./p1 < problem_1_Set1.in 
+* [BOJ]
+    * [Intermediate](https://github.com/congr/world/wiki/%EC%A4%91%EA%B8%892-2(DP%EC%A0%9C%EC%99%B8))
+    * [Inter-Advanced](https://github.com/congr/world/wiki/%EC%A4%91%EA%B8%89%EC%97%90%EC%84%9C-%EA%B3%A0%EA%B8%89(DP%EC%A0%9C%EC%99%B8))
+    * [DP only](https://github.com/congr/world/wiki/%EC%A4%91%EA%B8%89%EC%97%90%EC%84%9C-%EA%B3%A0%EA%B8%89(DP%EC%A0%9C%EC%99%B8))
