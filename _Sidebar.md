@@ -1,5 +1,3 @@
 [Note] DS & Algorithms
-Usage
-Usage: Sorting
-Usage: Tree
-Usage: Graph
+    * [Network Flow](https://github.com/congr/world/wiki/Network-Flow)
+    
